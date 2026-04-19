@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#0A0A0A"/>
+  <g stroke="#FFF6CF" stroke-width="8" fill="none" opacity="0.9">
+    <ellipse cx="300" cy="300" rx="220" ry="160"/>
+    <ellipse cx="300" cy="300" rx="180" ry="130"/>
+    <ellipse cx="300" cy="300" rx="140" ry="100"/>
+    <ellipse cx="300" cy="300" rx="100" ry="70"/>
+  </g>
+  <text x="300" y="540" text-anchor="middle" fill="#FFF6CF" font-family="Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="4">TUNNEL</text>
+</svg>
